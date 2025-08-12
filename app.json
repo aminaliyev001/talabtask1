@@ -1,5 +1,6 @@
 {
   "expo": {
+    "plugins": ["expo-router"],
     "name": "talab-task",
     "slug": "talab-task",
     "version": "1.0.0",
